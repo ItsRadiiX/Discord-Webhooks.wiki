@@ -9,3 +9,16 @@ Creating a basic message is as simple as the following:
 				.avatar_url("https://i.imgur.com/fXWJgvo.png/")
 				.content("This is a test message :)")
 				.build();
+
+## Sending a message to your WebHook.
+
+Sending any message to your WebHook is possible by doing the following:
+
+    DiscordWebHook.sendMessage(url, message);
+
+## Result 
+
+Combining the basic message with out sendMessage() method will result the following in our Discord Server:
+
+![](https://i.imgur.com/lixRe8m.png)
+
