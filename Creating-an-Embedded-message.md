@@ -7,7 +7,9 @@ It's just as simple as creating a new DiscordWebHook message:
     Embed embed = new Embed.Builder()
 				.title("A very creative Title :smile:")
 				.description("A short but super powerful description")
-				.author("ItsRadiiX", "https://itsradiix.github.io/Definity-Webhooks/", "https://i.imgur.com/fXWJgvo.png/")
+				.author("ItsRadiiX",
+ "https://itsradiix.github.io/Definity-Webhooks/",
+ "https://i.imgur.com/fXWJgvo.png/")
 				.build();
 
 We can also combine the Basic message with out new Embed to create an even cooler message!
@@ -19,7 +21,9 @@ We can also combine the Basic message with out new Embed to create an even coole
 				.embed(new Embed.Builder()
 						.title("A very creative Title :smile:")
 						.description("A short but super powerful description")
-						.author("ItsRadiiX", "https://itsradiix.github.io/Definity-Webhooks/", "https://i.imgur.com/fXWJgvo.png/")
+						.author("ItsRadiiX",
+ "https://itsradiix.github.io/Definity-Webhooks/",
+ "https://i.imgur.com/fXWJgvo.png/")
 						.build())
 				.build();
 
