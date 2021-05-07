@@ -1,7 +1,4 @@
-Now we will creating our first embedded message.
-
-## Basic embedded message
-
+Now we will creating our first basic embedded message.
 It's just as simple as creating a new DiscordWebHook message:
 
     Embed embed = new Embed.Builder()
