@@ -21,6 +21,14 @@ Currently the API supports the following:
    - Image URL
    - Custom author: name, URL + icon URL
    - Fields: used to create additional message field in the embed (Support for blank space)
-
+- (Multiple) Custom File uploading
+- Creating Polls
+- Using attachments where need be
+- Ability to set TTS
+- Add message Flags
+- Create a thread
+- Apply Tags to a thread
+- Custom mentioning of users, roles or everyone
+- Usage or proxy URL
 
 
